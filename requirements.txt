@@ -1,0 +1,6 @@
+flask==2.2.5
+tensorflow==2.20.0
+pillow
+numpy
+flask-cors
+gunicorn
